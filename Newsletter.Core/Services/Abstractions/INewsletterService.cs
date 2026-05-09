@@ -1,0 +1,8 @@
+using System;
+
+namespace Newsletter.Core.Services.Abstractions;
+
+public interface INewsletterService
+{
+    Task SendAsync(CancellationToken cancellationToken = default);
+}
